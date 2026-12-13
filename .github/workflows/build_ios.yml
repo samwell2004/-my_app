@@ -14,7 +14,7 @@ jobs:
           channel: stable
 
       - name: Create the iOS folder
-        run: flutter create --platforms=ios --org com.student --project-name final_project .
+        run: flutter create --platforms=ios --org com.student --project-name staff_schedule_app .
 
       - run: flutter pub get
 
